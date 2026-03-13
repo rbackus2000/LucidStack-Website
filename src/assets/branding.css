@@ -1,0 +1,118 @@
+
+/**
+ * LucidStack Branding - Core Styles
+ * This file contains the core branding elements for reference
+ */
+
+:root {
+  /* Primary Colors */
+  --lucid-teal: #00BFC5;
+  --lucid-dark: #1A1F2C;
+  --lucid-light: #E6FBFC;
+  --lucid-gray: #403E43;
+  
+  /* Secondary Colors */
+  --lucid-apple-blue: #0A84FF;
+  --lucid-google-green: #00C853;
+  --lucid-white: #FFFFFF;
+  --lucid-light-gray: #F6F6F7;
+
+  /* Typography */
+  --font-heading: 'Inter', system-ui, sans-serif;
+  --font-body: 'Roboto', system-ui, sans-serif;
+  
+  /* Spacing (in rems) */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  
+  /* Borders */
+  --border-radius-sm: 4px;
+  --border-radius-md: 8px;
+  --border-radius-lg: 12px;
+  
+  /* Animations */
+  --transition-fast: 200ms ease-out;
+  --transition-med: 300ms ease-out;
+  --transition-slow: 500ms ease-out;
+}
+
+/* Typography Examples */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  line-height: 1.2;
+}
+
+body, p, li, input, textarea {
+  font-family: var(--font-body);
+  line-height: 1.5;
+}
+
+/* Heading Styles */
+h1 {
+  font-size: 2.25rem;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 1.875rem;
+  font-weight: 700;
+}
+
+h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+h4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+h5 {
+  font-size: 1.125rem;
+  font-weight: 500;
+}
+
+h6 {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+/* Button Examples */
+.button-primary {
+  background-color: var(--lucid-teal);
+  color: white;
+  border-radius: var(--border-radius-md);
+  padding: var(--space-sm) var(--space-lg);
+  font-family: var(--font-heading);
+  font-weight: 500;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.button-primary:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(0, 191, 197, 0.2);
+}
+
+.button-secondary {
+  background-color: var(--lucid-dark);
+  color: white;
+  border: 1px solid var(--lucid-teal);
+  border-radius: var(--border-radius-md);
+  padding: var(--space-sm) var(--space-lg);
+  font-family: var(--font-heading);
+  font-weight: 500;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+/* Card Example */
+.card {
+  background-color: rgba(64, 62, 67, 0.2); /* lucid-gray at 20% */
+  border: 1px solid rgba(64, 62, 67, 0.3); /* lucid-gray at 30% */
+  border-radius: var(--border-radius-md);
+  padding: var(--space-lg);
+}

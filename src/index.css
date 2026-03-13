@@ -1,0 +1,89 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 20% 10%;
+    --foreground: 210 40% 98%;
+
+    --card: 220 20% 10%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 220 20% 10%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 182 100% 39%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 14% 25%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 220 14% 20%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 182 100% 39%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 14% 20%;
+    --input: 220 14% 20%;
+    --ring: 182 100% 39%;
+
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-lucid-dark text-foreground;
+  }
+
+  .app-section {
+    @apply py-16 px-4 md:px-8;
+  }
+
+  .container-custom {
+    @apply max-w-7xl mx-auto;
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl font-bold mb-8 text-center;
+  }
+
+  .btn-primary {
+    @apply bg-lucid-dark border border-lucid-DEFAULT/40 text-white hover:border-lucid-DEFAULT transition-all hover:shadow-lg hover:shadow-lucid-DEFAULT/20 hover:scale-[1.02];
+  }
+
+  /* Add hover effects for social links */
+  a.text-gray-400.hover\:text-lucid-DEFAULT {
+    @apply transition-transform duration-200 hover:scale-110;
+  }
+
+  .animate-delay-100 {
+    animation-delay: 100ms;
+  }
+  
+  .animate-delay-200 {
+    animation-delay: 200ms;
+  }
+  
+  .animate-delay-300 {
+    animation-delay: 300ms;
+  }
+  
+  .animate-delay-400 {
+    animation-delay: 400ms;
+  }
+  
+  .animate-delay-500 {
+    animation-delay: 500ms;
+  }
+}
