@@ -75,10 +75,38 @@ export const PLLogo = () => (
   </svg>
 );
 
+export const WPLogo = () => (
+  <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+    <defs>
+      <linearGradient id="gradWP" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stopColor="#EC4899" />
+        <stop offset="100%" stopColor="#BE185D" />
+      </linearGradient>
+    </defs>
+    <rect width="48" height="48" rx="12" fill="url(#gradWP)" />
+    <text x="24" y="24" {...textStyles}>WP</text>
+  </svg>
+);
+
+export const ASLogo = () => (
+  <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+    <defs>
+      <linearGradient id="gradAS" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stopColor="#22C55E" />
+        <stop offset="100%" stopColor="#15803D" />
+      </linearGradient>
+    </defs>
+    <rect width="48" height="48" rx="12" fill="url(#gradAS)" />
+    <text x="24" y="24" {...textStyles}>AS</text>
+  </svg>
+);
+
 export const logoMap: Record<string, React.FC> = {
   "BuildTrace": BTLogo,
   "Agent Skill Packs": SPLogo,
   "The OpenClaw Masterclass": MCLogo,
   "Agent Persona Pack": PPLogo,
   "Claude Code Prompt Library": PLLogo,
+  "ChatGPT Workflow Packs": WPLogo,
+  "Agent Studio": ASLogo,
 };

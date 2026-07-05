@@ -96,5 +96,37 @@ export const apps: AppData[] = [
       "Copy-paste ready with variable placeholders",
       "Quick-start guide with top 10 prompts for beginners"
     ]
+  },
+  {
+    id: 6,
+    name: "ChatGPT Workflow Packs",
+    description: "Pre-built workflow systems for ChatGPT Projects",
+    icon: "",
+    appStoreUrl: "",
+    googlePlayUrl: "",
+    websiteUrl: "https://workflows.lucidstack.ai",
+    ctaLabel: "Visit Store",
+    features: [
+      "Not prompts — complete operating systems",
+      "7 packs, 127 files, 90K+ words",
+      "Drop into ChatGPT Projects and go",
+      "Covers ops, content, sales, and more"
+    ]
+  },
+  {
+    id: 7,
+    name: "Agent Studio",
+    description: "Build AI agents in minutes",
+    icon: "",
+    appStoreUrl: "",
+    googlePlayUrl: "",
+    websiteUrl: "https://studio.lucidstack.ai",
+    ctaLabel: "Visit Site",
+    features: [
+      "Professional AI agent builder",
+      "Multi-provider support",
+      "Embeddable widgets",
+      "SKILL.md export"
+    ]
   }
 ];

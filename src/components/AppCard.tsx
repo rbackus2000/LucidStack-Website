@@ -11,7 +11,7 @@ interface AppCardProps {
 }
 
 const AppCard = ({ app, index }: AppCardProps) => {
-  const isFeatured = ["BuildTrace", "Agent Skill Packs", "The OpenClaw Masterclass", "Agent Persona Pack", "Claude Code Prompt Library"].includes(app.name);
+  const isFeatured = ["BuildTrace", "Agent Skill Packs", "The OpenClaw Masterclass", "Agent Persona Pack", "Claude Code Prompt Library", "ChatGPT Workflow Packs", "Agent Studio"].includes(app.name);
   const LogoComponent = logoMap[app.name];
   const ctaUrl = app.paymentUrl || app.websiteUrl;
 
@@ -57,13 +57,25 @@ const AppCard = ({ app, index }: AppCardProps) => {
         )}
         <div className="flex gap-2 justify-end w-full">
           {isFeatured && ctaUrl ? (
-            <Button
-              className="h-8 text-xs bg-primary border-none hover:bg-primary/90 flex items-center gap-1"
-              onClick={() => window.open(ctaUrl, '_blank')}
-            >
-              <ExternalLink className="w-4 h-4" />
-              {app.ctaLabel || 'Visit Site'}
-            </Button>
+            <>
+              {app.paymentUrl && app.websiteUrl && (
+                <Button
+                  variant="outline"
+                  className="h-8 text-xs border-lucid-gray/50 bg-transparent hover:bg-lucid-gray/20 flex items-center gap-1"
+                  onClick={() => window.open(app.websiteUrl, '_blank')}
+                >
+                  <ExternalLink className="w-4 h-4" />
+                  Visit Store
+                </Button>
+              )}
+              <Button
+                className="h-8 text-xs bg-primary border-none hover:bg-primary/90 flex items-center gap-1"
+                onClick={() => window.open(ctaUrl, '_blank')}
+              >
+                <ExternalLink className="w-4 h-4" />
+                {app.ctaLabel || 'Visit Site'}
+              </Button>
+            </>
           ) : !isFeatured ? (
             <>
               <Button 
