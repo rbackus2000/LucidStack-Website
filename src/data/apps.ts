@@ -7,6 +7,8 @@ export interface AppData {
   appStoreUrl: string;
   googlePlayUrl: string;
   websiteUrl?: string;
+  paymentUrl?: string;
+  ctaLabel?: string;
   features: string[];
 }
 
@@ -19,6 +21,7 @@ export const apps: AppData[] = [
     appStoreUrl: "",
     googlePlayUrl: "",
     websiteUrl: "https://buildtrace.cloud",
+    ctaLabel: "Visit Site",
     features: [
       "AI-generated summaries after every commit",
       "Never lose context between coding sessions",
@@ -34,6 +37,8 @@ export const apps: AppData[] = [
     appStoreUrl: "",
     googlePlayUrl: "",
     websiteUrl: "https://skills.lucidstack.ai",
+    paymentUrl: "https://buy.stripe.com/test_9B65kEdcg6Jx0nM23A3Je05",
+    ctaLabel: "Get Bundle — $29",
     features: [
       "5 drop-in SKILL.md files: Sales, Content, Code Review, Support, SEO",
       "Instant setup — copy to your workspace and go",
@@ -49,6 +54,8 @@ export const apps: AppData[] = [
     appStoreUrl: "",
     googlePlayUrl: "",
     websiteUrl: "https://masterclass.lucidstack.ai",
+    paymentUrl: "https://buy.stripe.com/test_28E14o5JO0l94E20Zw3Je06",
+    ctaLabel: "Get It — $39",
     features: [
       "13 chapters, 14,600+ words of practical guidance",
       "Real production case studies and code examples",
@@ -64,6 +71,8 @@ export const apps: AppData[] = [
     appStoreUrl: "",
     googlePlayUrl: "",
     websiteUrl: "https://personas.lucidstack.ai",
+    paymentUrl: "https://buy.stripe.com/test_5kQ4gAc8c1pdday7nU3Je07",
+    ctaLabel: "Get It — $29",
     features: [
       "Executive Assistant, Sales Rep, Social Media, Tech Writer, Research, CS",
       "Complete SOUL.md and IDENTITY.md per persona",
@@ -79,6 +88,8 @@ export const apps: AppData[] = [
     appStoreUrl: "",
     googlePlayUrl: "",
     websiteUrl: "https://prompts.lucidstack.ai",
+    paymentUrl: "https://buy.stripe.com/test_8x2aEYc8c4Bp4E27nU3Je08",
+    ctaLabel: "Get It — $15",
     features: [
       "Code generation, debugging, architecture, security, DevOps, refactoring",
       "Each prompt includes use case, instructions, and pro tips",

@@ -10,6 +10,7 @@ import Privacy from "./pages/Privacy";
 import Terms from "./pages/Terms";
 import OptOut from "./pages/OptOut";
 import Contact from "./pages/Contact";
+import Download from "./pages/Download";
 import NotFound from "./pages/NotFound";
 import Layout from "./components/Layout";
 
@@ -29,6 +30,7 @@ const App = () => (
             <Route path="/terms" element={<Terms />} />
             <Route path="/opt-out" element={<OptOut />} />
             <Route path="/contact" element={<Contact />} />
+            <Route path="/download" element={<Download />} />
             <Route path="*" element={<NotFound />} />
           </Route>
         </Routes>
