@@ -3,7 +3,6 @@ import { AppData } from "@/data/apps";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardFooter, CardHeader } from "@/components/ui/card";
 import { Check, ExternalLink } from "lucide-react";
-import { logoMap } from "@/components/AppLogos";
 
 interface AppCardProps {
   app: AppData;
@@ -11,88 +10,51 @@ interface AppCardProps {
 }
 
 const AppCard = ({ app, index }: AppCardProps) => {
-  const isFeatured = ["BuildTrace", "Agent Skill Packs", "The OpenClaw Masterclass", "Agent Persona Pack", "Claude Code Prompt Library", "ChatGPT Workflow Packs", "Agent Studio"].includes(app.name);
-  const LogoComponent = logoMap[app.name];
-  const ctaUrl = app.paymentUrl || app.websiteUrl;
-
   return (
-    <Card className={`bg-lucid-gray/20 border-lucid-gray/30 overflow-hidden animate-fade-in opacity-0`} 
-          style={{ animationDelay: `${index * 100}ms` }}>
+    <Card
+      className="bg-lucid-gray/20 border-lucid-gray/30 overflow-hidden animate-fade-in opacity-0 flex flex-col"
+      style={{ animationDelay: `${index * 100}ms` }}
+    >
       <CardHeader className="pb-2">
-        <div className="flex items-center gap-4">
-          {isFeatured ? (
-            <>
-              <div className="flex-shrink-0">
-                {LogoComponent ? <LogoComponent /> : null}
-              </div>
-              <div className="text-left">
-                <h3 className="text-xl font-bold">{app.name}</h3>
-                <p className="text-muted-foreground text-sm">{app.description}</p>
-              </div>
-            </>
-          ) : (
-            <div className="flex items-center gap-4">
-              {LogoComponent ? <LogoComponent /> : null}
+        <div className="flex items-start gap-4">
+          <img
+            src={app.logo}
+            alt={`${app.name} logo`}
+            width={56}
+            height={56}
+            className="w-14 h-14 rounded-xl flex-shrink-0"
+          />
+          <div className="text-left min-w-0">
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+              <h3 className="text-xl font-bold">{app.name}</h3>
+              {app.status && (
+                <span className="text-xs font-medium text-white bg-primary/20 border border-primary/40 rounded-full px-2.5 py-0.5">
+                  {app.status}
+                </span>
+              )}
             </div>
-          )}
+            <p className="text-muted-foreground text-sm mt-1">{app.tagline}</p>
+          </div>
         </div>
       </CardHeader>
-      {isFeatured ? (
-        <CardContent className="pt-0">
-          <div className="space-y-2 mt-2">
-            {app.features.map((feature, i) => (
-              <div key={i} className="flex gap-2 items-start">
-                <Check className="w-4 h-4 text-primary mt-1 flex-shrink-0" />
-                <span className="text-sm text-left">{feature}</span>
-              </div>
-            ))}
-          </div>
-        </CardContent>
-      ) : null}
-      <CardFooter className="flex flex-col gap-4 pt-2">
-        {!isFeatured && (
-          <div className="animate-pulse w-full text-center bg-primary/20 py-2 rounded-md border border-primary/40">
-            <span className="font-bold text-primary">Coming Soon</span>
-          </div>
-        )}
-        <div className="flex gap-2 justify-end w-full">
-          {isFeatured && ctaUrl ? (
-            <>
-              {app.paymentUrl && app.websiteUrl && (
-                <Button
-                  variant="outline"
-                  className="h-8 text-xs border-lucid-gray/50 bg-transparent hover:bg-lucid-gray/20 flex items-center gap-1"
-                  onClick={() => window.open(app.websiteUrl, '_blank')}
-                >
-                  <ExternalLink className="w-4 h-4" />
-                  Visit Store
-                </Button>
-              )}
-              <Button
-                className="h-8 text-xs bg-primary border-none hover:bg-primary/90 flex items-center gap-1"
-                onClick={() => window.open(ctaUrl, '_blank')}
-              >
-                <ExternalLink className="w-4 h-4" />
-                {app.ctaLabel || 'Visit Site'}
-              </Button>
-            </>
-          ) : !isFeatured ? (
-            <>
-              <Button 
-                className="h-8 text-xs bg-[#0A84FF] border-none hover:bg-[#0A84FF]/90 flex items-center gap-1"
-                onClick={() => window.open(app.appStoreUrl, '_blank')}
-              >
-                App Store
-              </Button>
-              <Button
-                className="h-8 text-xs bg-[#00C853] border-none hover:bg-[#00C853]/90 flex items-center gap-1"
-                onClick={() => window.open(app.googlePlayUrl, '_blank')}
-              >
-                Google Play
-              </Button>
-            </>
-          ) : null}
-        </div>
+      <CardContent className="pt-2 flex-1 text-left">
+        <p className="text-sm text-gray-300 mb-4">{app.description}</p>
+        <ul className="space-y-2">
+          {app.features.map((feature) => (
+            <li key={feature} className="flex gap-2 items-start">
+              <Check className="w-4 h-4 text-primary mt-0.5 flex-shrink-0" aria-hidden="true" />
+              <span className="text-sm">{feature}</span>
+            </li>
+          ))}
+        </ul>
+      </CardContent>
+      <CardFooter className="justify-end pt-2">
+        <Button asChild className="bg-primary border-none hover:bg-primary/90">
+          <a href={app.websiteUrl} target="_blank" rel="noopener">
+            <ExternalLink className="w-4 h-4" aria-hidden="true" />
+            {app.ctaLabel}
+          </a>
+        </Button>
       </CardFooter>
     </Card>
   );

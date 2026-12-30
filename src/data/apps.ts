@@ -2,131 +2,81 @@
 export interface AppData {
   id: number;
   name: string;
+  tagline: string;
   description: string;
-  icon: string;
-  appStoreUrl: string;
-  googlePlayUrl: string;
-  websiteUrl?: string;
-  paymentUrl?: string;
-  ctaLabel?: string;
+  logo: string;
+  websiteUrl: string;
+  ctaLabel: string;
+  /** Shown as a badge while a product is not open to customers yet. */
+  status?: string;
   features: string[];
 }
 
 export const apps: AppData[] = [
   {
     id: 1,
-    name: "BuildTrace",
-    description: "AI-powered commit logging for developers who ship fast",
-    icon: "",
-    appStoreUrl: "",
-    googlePlayUrl: "",
-    websiteUrl: "https://buildtrace.cloud",
-    ctaLabel: "Visit Site",
+    name: "Vallaris",
+    tagline: "AI monitoring and prediction for every site",
+    description:
+      "A security operations platform that brings video, doors and patrols into one system. AI checks camera detections before they reach an operator, and a person makes every final call.",
+    logo: "/app-logos/vallaris.svg",
+    websiteUrl: "https://vallaris.ai",
+    ctaLabel: "Visit Vallaris",
+    status: "Waitlist open",
     features: [
-      "AI-generated summaries after every commit",
-      "Never lose context between coding sessions",
-      "Built-in chat rooms for developer collaboration",
-      "Free to start, no credit card required"
+      "AI screening of camera detections, so only what needs a person gets through",
+      "Door activity checked against what the camera actually saw",
+      "Virtual patrols on the cameras you already own",
+      "Incident exports that investigators and insurers can check for themselves"
     ]
   },
   {
     id: 2,
-    name: "Agent Skill Packs",
-    description: "Production-ready AI agent skills for Claude Code",
-    icon: "",
-    appStoreUrl: "",
-    googlePlayUrl: "",
-    websiteUrl: "https://skills.lucidstack.ai",
-    paymentUrl: "https://buy.stripe.com/test_9B65kEdcg6Jx0nM23A3Je05",
-    ctaLabel: "Get Bundle — $29",
+    name: "Renderyx",
+    tagline: "AI virtual staging and room design",
+    description:
+      "Upload a photo of any room, garage, backyard or home exterior and get a photorealistic redesign in seconds. Built for real estate agents, designers, contractors and homeowners.",
+    logo: "/app-logos/renderyx.png",
+    websiteUrl: "https://www.renderyx.com",
+    ctaLabel: "Visit Renderyx",
     features: [
-      "5 drop-in SKILL.md files: Sales, Content, Code Review, Support, SEO",
-      "Instant setup — copy to your workspace and go",
-      "Free sample included — SEO Research Agent",
-      "Bundle: $29 (launch price) or $19 each"
+      "Five design styles: Modern, Traditional, Minimalist, Farmhouse and Industrial",
+      "Empty Room mode removes furniture and clutter from a photo",
+      "Shoppable designs with product links on each piece",
+      "Share by link or download for client presentations"
     ]
   },
   {
     id: 3,
-    name: "The OpenClaw Masterclass",
-    description: "The complete guide to building AI agent systems",
-    icon: "",
-    appStoreUrl: "",
-    googlePlayUrl: "",
-    websiteUrl: "https://masterclass.lucidstack.ai",
-    paymentUrl: "https://buy.stripe.com/test_28E14o5JO0l94E20Zw3Je06",
-    ctaLabel: "Get It — $39",
+    name: "Backus Design Co.",
+    tagline: "Architectural concrete studio",
+    description:
+      "An online catalog and store for a Texas studio that hand-casts sinks, furniture, tile and wall art in glass-fiber reinforced concrete.",
+    logo: "/app-logos/backus-design-co.svg",
+    websiteUrl: "https://www.backusdesignco.com",
+    ctaLabel: "Visit Backus Design Co.",
     features: [
-      "13 chapters, 14,600+ words of practical guidance",
-      "Real production case studies and code examples",
-      "Covers installation, security, automation, and deployment",
-      "Includes Chapter 13: Real-World Workflows"
+      "Sinks, furniture, tile, slat wall art and hard goods",
+      "Standard and wood-grain concrete colors with a choice of sealer finish",
+      "Custom commissions and a trade program",
+      "Made in small batches, then signed and numbered"
     ]
   },
   {
     id: 4,
-    name: "Agent Persona Pack",
-    description: "6 pre-built AI agent personalities with deep identity files",
-    icon: "",
-    appStoreUrl: "",
-    googlePlayUrl: "",
-    websiteUrl: "https://personas.lucidstack.ai",
-    paymentUrl: "https://buy.stripe.com/test_5kQ4gAc8c1pdday7nU3Je07",
-    ctaLabel: "Get It — $29",
+    name: "Suds & Surge",
+    tagline: "Soft washing and pressure washing, run on our own software",
+    description:
+      "An exterior cleaning service for the North Dallas suburbs, powered by a field-service platform we built to take each job from first quote to final payment.",
+    logo: "/app-logos/suds-and-surge.png",
+    websiteUrl: "https://www.sudsandsurge.com",
+    ctaLabel: "Visit Suds & Surge",
+    status: "Launching soon",
     features: [
-      "Executive Assistant, Sales Rep, Social Media, Tech Writer, Research, CS",
-      "Complete SOUL.md and IDENTITY.md per persona",
-      "Backstories, communication styles, behavioral frameworks",
-      "Works with OpenClaw, Claude Code, and any agent system"
-    ]
-  },
-  {
-    id: 5,
-    name: "Claude Code Prompt Library",
-    description: "50+ battle-tested prompts organized by category",
-    icon: "",
-    appStoreUrl: "",
-    googlePlayUrl: "",
-    websiteUrl: "https://prompts.lucidstack.ai",
-    paymentUrl: "https://buy.stripe.com/test_8x2aEYc8c4Bp4E27nU3Je08",
-    ctaLabel: "Get It — $15",
-    features: [
-      "Code generation, debugging, architecture, security, DevOps, refactoring",
-      "Each prompt includes use case, instructions, and pro tips",
-      "Copy-paste ready with variable placeholders",
-      "Quick-start guide with top 10 prompts for beginners"
-    ]
-  },
-  {
-    id: 6,
-    name: "ChatGPT Workflow Packs",
-    description: "Pre-built workflow systems for ChatGPT Projects",
-    icon: "",
-    appStoreUrl: "",
-    googlePlayUrl: "",
-    websiteUrl: "https://workflows.lucidstack.ai",
-    ctaLabel: "Visit Store",
-    features: [
-      "Not prompts — complete operating systems",
-      "7 packs, 127 files, 90K+ words",
-      "Drop into ChatGPT Projects and go",
-      "Covers ops, content, sales, and more"
-    ]
-  },
-  {
-    id: 7,
-    name: "Agent Studio",
-    description: "Build AI agents in minutes",
-    icon: "",
-    appStoreUrl: "",
-    googlePlayUrl: "",
-    websiteUrl: "https://studio.lucidstack.ai",
-    ctaLabel: "Visit Site",
-    features: [
-      "Professional AI agent builder",
-      "Multi-provider support",
-      "Embeddable widgets",
-      "SKILL.md export"
+      "Instant online quotes with satellite property measurement",
+      "AI receptionist that answers questions and captures leads",
+      "Scheduling, dispatch and a mobile app for crews",
+      "Customer portal for quotes, appointments and payments"
     ]
   }
 ];

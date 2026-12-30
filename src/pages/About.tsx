@@ -70,7 +70,7 @@ const About = () => {
             </section>
             
             <section className="bg-white/5 rounded-xl p-6 md:p-8 border border-white/10 animate-fade-in opacity-0" style={{ animationDelay: "500ms" }}>
-              <h2 className="text-2xl font-semibold text-white mb-4 text-center">BuildTrace is just the beginning.</h2>
+              <h2 className="text-2xl font-semibold text-white mb-4 text-center">Vallaris, Renderyx, Backus Design Co. and Suds &amp; Surge are just the beginning.</h2>
               <p className="text-gray-300 mb-6 text-center">
                 Stay tuned for more tools designed to turn your ideas into impact.
               </p>
