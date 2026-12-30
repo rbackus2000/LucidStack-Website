@@ -12,7 +12,7 @@ const About = () => {
             <section className="bg-lucid-gray/10 rounded-xl p-6 md:p-8 border border-lucid-gray/20 animate-fade-in opacity-0" style={{ animationDelay: "100ms" }}>
               <h2 className="text-2xl font-semibold text-white mb-4">About LucidStack.ai</h2>
               <p className="text-gray-300 mb-4">
-                LucidStack.ai is a technology studio dedicated to building intelligent tools that empower creators, developers, and founders to bring ideas to life — faster and with less friction. We specialize in AI-assisted workflows that bridge the gap between imagination and execution, with a focus on practical automation, intuitive design, and scalable development solutions.
+                LucidStack is a product company. We design, build and own complete software systems with AI embedded in each one. We are not a web design agency, and nothing on this site was built for a client. Vallaris and Renderyx are products we offer to customers. Backus Design Co. and Suds &amp; Surge are our own businesses, and we built the systems that run them.
               </p>
             </section>
             
@@ -22,7 +22,7 @@ const About = () => {
                 <h2 className="text-2xl font-semibold text-white">Our Mission</h2>
               </div>
               <p className="text-gray-300">
-                Our mission is simple: make building easier. Whether it's transforming a raw app idea into a structured development prompt or launching tools that accelerate prototyping, LucidStack.ai creates products that remove roadblocks and put momentum in the hands of makers.
+                Our mission is to put AI to work inside the everyday systems a business depends on: watching over a site, designing a space, quoting a job or making a product. Running our own businesses on our software shows us what works before anyone else relies on it.
               </p>
             </section>
             
@@ -31,9 +31,9 @@ const About = () => {
                 <div className="mb-4">
                   <Globe className="text-amber-400 w-8 h-8" />
                 </div>
-                <h3 className="text-xl font-semibold text-white mb-2">Global Impact</h3>
+                <h3 className="text-xl font-semibold text-white mb-2">Independent</h3>
                 <p className="text-gray-300">
-                  Based in the U.S. and independently operated, we reach creators worldwide.
+                  LucidStack is based in the U.S. and independently operated.
                 </p>
               </div>
               
@@ -72,7 +72,7 @@ const About = () => {
             <section className="bg-white/5 rounded-xl p-6 md:p-8 border border-white/10 animate-fade-in opacity-0" style={{ animationDelay: "500ms" }}>
               <h2 className="text-2xl font-semibold text-white mb-4 text-center">Vallaris, Renderyx, Backus Design Co. and Suds &amp; Surge are just the beginning.</h2>
               <p className="text-gray-300 mb-6 text-center">
-                Stay tuned for more tools designed to turn your ideas into impact.
+                We are building more of our own systems with AI at the core.
               </p>
             </section>
           </div>

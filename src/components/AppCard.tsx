@@ -2,7 +2,7 @@
 import { AppData } from "@/data/apps";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardFooter, CardHeader } from "@/components/ui/card";
-import { Check, ExternalLink } from "lucide-react";
+import { Check, ExternalLink, Sparkles } from "lucide-react";
 
 interface AppCardProps {
   app: AppData;
@@ -39,6 +39,13 @@ const AppCard = ({ app, index }: AppCardProps) => {
       </CardHeader>
       <CardContent className="pt-2 flex-1 text-left">
         <p className="text-sm text-gray-300 mb-4">{app.description}</p>
+        <div className="flex gap-2 items-start rounded-lg bg-primary/10 border border-primary/30 p-3 mb-4">
+          <Sparkles className="w-4 h-4 text-primary mt-0.5 flex-shrink-0" aria-hidden="true" />
+          <p className="text-sm">
+            <span className="font-semibold text-white">AI built in: </span>
+            {app.ai}
+          </p>
+        </div>
         <ul className="space-y-2">
           {app.features.map((feature) => (
             <li key={feature} className="flex gap-2 items-start">

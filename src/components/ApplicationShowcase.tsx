@@ -15,7 +15,7 @@ const ApplicationShowcase = () => {
         <div className="text-center mb-16 animate-fade-in opacity-0">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Our Applications</h2>
           <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-            Discover our suite of intelligent applications designed to enhance your digital experience.
+            Each one is our own product or business, not client work. We design, build and own the whole system, with AI working inside it.
           </p>
         </div>
         

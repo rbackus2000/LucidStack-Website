@@ -25,7 +25,7 @@ const Hero = () => {
               Intelligent Solutions for the <span className="text-lucid-DEFAULT">Digital Age</span>
             </h1>
             <p className="text-xl text-gray-300">
-              LucidStack builds innovative AI-powered applications that help users think clearer, work smarter, and achieve more.
+              LucidStack designs, builds and owns complete software systems with AI embedded in each one. Every application here is our own.
             </p>
             <div className="flex flex-wrap gap-4">
               <Button 

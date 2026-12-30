@@ -15,7 +15,7 @@ const CallToAction = () => {
           <div className="relative z-10 text-center max-w-3xl mx-auto animate-fade-in opacity-0">
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">Ready to experience the future?</h2>
             <p className="text-xl text-gray-300">
-              Explore our applications today and discover the power of intelligent technology in your everyday life.
+              Explore the systems we have built for ourselves and our customers, and see AI doing real work inside each one.
             </p>
           </div>
         </div>

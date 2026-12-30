@@ -9,6 +9,8 @@ export interface AppData {
   ctaLabel: string;
   /** Shown as a badge while a product is not open to customers yet. */
   status?: string;
+  /** What the AI inside the system does. */
+  ai: string;
   features: string[];
 }
 
@@ -18,11 +20,12 @@ export const apps: AppData[] = [
     name: "Vallaris",
     tagline: "AI monitoring and prediction for every site",
     description:
-      "A security operations platform that brings video, doors and patrols into one system. AI checks camera detections before they reach an operator, and a person makes every final call.",
+      "Our own security platform for organizations that run their own cameras. It brings video, doors and patrols into one system, and a person makes every final call.",
     logo: "/app-logos/vallaris.svg",
     websiteUrl: "https://vallaris.ai",
     ctaLabel: "Visit Vallaris",
     status: "Waitlist open",
+    ai: "Reviews every alarm, writes up what happened and proposes the next step.",
     features: [
       "AI screening of camera detections, so only what needs a person gets through",
       "Door activity checked against what the camera actually saw",
@@ -35,10 +38,11 @@ export const apps: AppData[] = [
     name: "Renderyx",
     tagline: "AI virtual staging and room design",
     description:
-      "Upload a photo of any room, garage, backyard or home exterior and get a photorealistic redesign in seconds. Built for real estate agents, designers, contractors and homeowners.",
+      "Our own design tool for real estate agents, designers, contractors and homeowners. Upload a photo of a room, garage, backyard or home exterior and get a redesign in seconds.",
     logo: "/app-logos/renderyx.png",
     websiteUrl: "https://www.renderyx.com",
     ctaLabel: "Visit Renderyx",
+    ai: "Studies the photo and creates a photorealistic version of the same space.",
     features: [
       "Five design styles: Modern, Traditional, Minimalist, Farmhouse and Industrial",
       "Empty Room mode removes furniture and clutter from a photo",
@@ -49,32 +53,34 @@ export const apps: AppData[] = [
   {
     id: 3,
     name: "Backus Design Co.",
-    tagline: "Architectural concrete studio",
+    tagline: "Our concrete studio, run on our own software",
     description:
-      "An online catalog and store for a Texas studio that hand-casts sinks, furniture, tile and wall art in glass-fiber reinforced concrete.",
+      "Our own Texas studio, which hand-casts concrete sinks, furniture, tile and wall art. We built the operations system behind it, from product design to delivery.",
     logo: "/app-logos/backus-design-co.svg",
     websiteUrl: "https://www.backusdesignco.com",
     ctaLabel: "Visit Backus Design Co.",
+    ai: "An assistant helps design new pieces, pictures concepts, and drafts market reports and campaigns.",
     features: [
-      "Sinks, furniture, tile, slat wall art and hard goods",
-      "Standard and wood-grain concrete colors with a choice of sealer finish",
-      "Custom commissions and a trade program",
-      "Made in small batches, then signed and numbered"
+      "One product record drives design, build steps and quality checks",
+      "Material, batch and cost calculations for each piece",
+      "Quotes with e-signature, invoices, orders and shipping",
+      "Online store and trade program connected to the same system"
     ]
   },
   {
     id: 4,
     name: "Suds & Surge",
-    tagline: "Soft washing and pressure washing, run on our own software",
+    tagline: "Our exterior cleaning business, run on our own software",
     description:
-      "An exterior cleaning service for the North Dallas suburbs, powered by a field-service platform we built to take each job from first quote to final payment.",
+      "Our own soft washing and pressure washing company for the North Dallas suburbs. We built the field-service system that takes each job from first quote to final payment.",
     logo: "/app-logos/suds-and-surge.png",
     websiteUrl: "https://www.sudsandsurge.com",
     ctaLabel: "Visit Suds & Surge",
     status: "Launching soon",
+    ai: "Answers customer texts, captures leads, suggests replies and drafts campaigns.",
     features: [
       "Instant online quotes with satellite property measurement",
-      "AI receptionist that answers questions and captures leads",
+      "Jobs, invoices and purchasing in one dashboard",
       "Scheduling, dispatch and a mobile app for crews",
       "Customer portal for quotes, appointments and payments"
     ]
